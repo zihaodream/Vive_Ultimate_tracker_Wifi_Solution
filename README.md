@@ -1,7 +1,7 @@
 This project is no longer actively developed by the original author. It is continued by citrand with permission:
-https://github.com/citrand/Vive _Ultimate_tracker_Wifi_Solution
+https://github.com/citrand/Vive_Ultimate_tracker_Wifi_Solution
 
-此项目已不再由原作者开发。citrand 经许可继续开发：https://github.com/citrand/Vive _Ultimate_tracker_Wifi_Solution
+此项目已不再由原作者开发。citrand 经许可继续开发：https://github.com/citrand/Vive_Ultimate_tracker_Wifi_Solution
 
 
 # Vive Ultimate Tracker WiFi-only Bridge
